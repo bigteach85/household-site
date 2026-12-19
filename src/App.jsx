@@ -6,7 +6,7 @@ const SIGN_IN_URL = "https://app.householdstudio.com/?mode=signin";
 const FOUNDING_URL = "https://app.householdstudio.com/founding-100";
 const PRIVACY_URL = "https://app.householdstudio.com/privacy";
 const TRUST_URL = "https://app.householdstudio.com/trust";
-const CONTACT_EMAIL = "kenneth.george.jr@gmail.com";
+const CONTACT_EMAIL = "hello@householdstudio.com";
 
 function HouseholdWordmark({ inverse = false, className = "" }) {
   return (

@@ -1,7 +1,11 @@
 import { renderToString } from 'react-dom/server'
 import App from './App.jsx'
-import CommunityCounter from './CommunityCounter.jsx'
+import OurStory from './OurStory.jsx'
 
-export function render() {
-  return renderToString(<><App /><CommunityCounter /></>)
+export function renderHome() {
+  return renderToString(<App />)
+}
+
+export function renderStory() {
+  return renderToString(<OurStory />)
 }

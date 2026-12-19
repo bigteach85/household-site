@@ -1,1 +1,26 @@
-/*    /index.html   200
+# Legacy marketing URLs from the earlier multi-page sitemap.
+/how-it-works     /            301
+/how-it-works/    /            301
+/relationships    /            301
+/relationships/   /            301
+/responsibilities /            301
+/responsibilities/ /           301
+/care             /            301
+/care/            /            301
+/records          /            301
+/records/         /            301
+/money            /            301
+/money/           /            301
+/plan             /            301
+/plan/            /            301
+/preparedness     /            301
+/preparedness/    /            301
+/beta             /            301
+/beta/            /            301
+/about            /our-story   301
+/about/           /our-story   301
+/privacy          https://app.householdstudio.com/privacy  301
+/privacy/         https://app.householdstudio.com/privacy  301
+/trust            https://app.householdstudio.com/trust    301
+/trust/           https://app.householdstudio.com/trust    301
+/our-story/       /our-story   301

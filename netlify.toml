@@ -1,0 +1,8 @@
+"$schema" = "https://open-api.netlify.com/netlify.schema.json"
+
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+# Unknown paths should 404. Real pages are prerendered as static HTML.
+# Do not add a catch-all rewrite to /index.html.

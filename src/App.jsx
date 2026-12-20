@@ -91,6 +91,9 @@ function App() {
               <p className="hero-secondary">
                 Helping shape the first 100 households? <a href={FOUNDING_URL}>Join the Founding 100</a>
               </p>
+              <p className="hero-secondary hero-beta-note">
+                The iPhone app is now in private TestFlight for Founding 100 families.
+              </p>
             </div>
           </div>
           <figure className="hero-photo">

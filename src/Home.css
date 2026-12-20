@@ -191,6 +191,11 @@ img { max-width: 100%; }
   text-underline-offset: 3px;
 }
 
+.hero-beta-note {
+  margin-top: 6px;
+  font-size: 0.86rem;
+}
+
 .hero-photo {
   margin: 0;
   overflow: hidden;

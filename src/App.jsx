@@ -31,7 +31,7 @@ function SiteFooter() {
         <nav className="footer-links" aria-label="Footer">
           <a href="/#how-it-works">How it works</a>
           <a href="/our-story">Our Story</a>
-          <a href="/news/testflight/">Beta news</a>
+          <a href="/news/">News &amp; Updates</a>
           <a href={PRIVACY_URL}>Privacy Policy</a>
           <a href={TRUST_URL}>Trust Center</a>
           <a href={`mailto:${CONTACT_EMAIL}`}>Contact</a>
@@ -57,6 +57,7 @@ function App() {
           <nav className="nav-links" aria-label="Primary">
             <a href="#how-it-works">How it works</a>
             <a href="/our-story">Our Story</a>
+            <a href="/news/">News &amp; Updates</a>
           </nav>
           <a className="sign-in desktop-sign-in" href={SIGN_IN_URL}>Sign in</a>
           <button
@@ -76,6 +77,7 @@ function App() {
           <nav className="mobile-menu-links" aria-label="Mobile">
             <a href="#how-it-works" onClick={() => setMenuOpen(false)}>How it works</a>
             <a href="/our-story" onClick={() => setMenuOpen(false)}>Our Story</a>
+            <a href="/news/" onClick={() => setMenuOpen(false)}>News &amp; Updates</a>
           </nav>
           <a className="mobile-enter" href={SIGN_IN_URL} onClick={() => setMenuOpen(false)}>Sign in</a>
           <p className="mobile-menu-signature">20 seconds. Clarity. Back to life.</p>

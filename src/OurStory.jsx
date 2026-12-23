@@ -96,6 +96,7 @@ export default function OurStory() {
           <p>As our parents got older, the question became bigger than bills and organization.</p>
           <p>If something happened, would we know what they have, where it is, what needs to happen, and who needs to know?</p>
           <p>That question became part of Care &amp; Prepare, Household’s place for health, care, and preparedness details when a family is looking after someone.</p>
+          <p><a style={{ textDecoration: "underline", textUnderlineOffset: 4 }} href="/caring-for-aging-parents/">Explore Household for families caring for aging parents →</a></p>
         </div>
       </section>
 
@@ -131,6 +132,7 @@ export default function OurStory() {
             <a href="/#how-it-works">How it works</a>
             <a href="/our-story">Our Story</a>
             <a href="/news/">News &amp; Updates</a>
+            <a href="/caring-for-aging-parents/">Caring for aging parents</a>
             <a href={PRIVACY_URL}>Privacy Policy</a>
             <a href={TRUST_URL}>Trust Center</a>
             <a href={`mailto:${CONTACT_EMAIL}`}>Contact</a>

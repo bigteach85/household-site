@@ -31,6 +31,7 @@ function SiteFooter() {
         <nav className="footer-links" aria-label="Footer">
           <a href="/#how-it-works">How it works</a>
           <a href="/our-story">Our Story</a>
+          <a href="/news/testflight/">Beta news</a>
           <a href={PRIVACY_URL}>Privacy Policy</a>
           <a href={TRUST_URL}>Trust Center</a>
           <a href={`mailto:${CONTACT_EMAIL}`}>Contact</a>
@@ -96,7 +97,7 @@ function App() {
                 Helping shape the first 100 households? <a href={FOUNDING_URL}>Join the Founding 100</a>
               </p>
               <p className="hero-secondary hero-beta-note">
-                The iPhone app is now in private TestFlight for Founding 100 families.{" "}<a href="#testflight-preview">Explore the beta preview</a>.
+                Apple approved the iPhone beta for external TestFlight testing.{" "}<a href="/news/testflight/">Read the announcement &amp; join the beta</a>.
               </p>
             </div>
           </div>

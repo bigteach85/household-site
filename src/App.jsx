@@ -32,6 +32,7 @@ function SiteFooter() {
           <a href="/#how-it-works">How it works</a>
           <a href="/our-story">Our Story</a>
           <a href="/news/">News &amp; Updates</a>
+          <a href="/caring-for-aging-parents/">Caring for aging parents</a>
           <a href={PRIVACY_URL}>Privacy Policy</a>
           <a href={TRUST_URL}>Trust Center</a>
           <a href={`mailto:${CONTACT_EMAIL}`}>Contact</a>
@@ -162,6 +163,7 @@ function App() {
                   Keep care details with the people they belong to, so a refill, appointment, or check-in
                   is visible to whoever is helping that day.
                 </p>
+                <p style={{ marginTop: 14 }}><a style={{ textDecoration: "underline", textUnderlineOffset: 4 }} href="/caring-for-aging-parents/">Explore Household for families caring for aging parents →</a></p>
               </div>
               <figure className="product-crop beta-preview-figure ">
                 <img src={BETA_PREVIEWS["build9-care"]} alt="Illustrative Recovery Companion view with a family check-in, care status, and the people included." width="780" height="1688" loading="lazy" decoding="async" />

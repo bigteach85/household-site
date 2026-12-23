@@ -31,6 +31,7 @@ function SiteFooter() {
         <nav className="footer-links" aria-label="Footer">
           <a href="/#how-it-works">How it works</a>
           <a href="/our-story">Our Story</a>
+          <a href="/news/">News &amp; Updates</a>
           <a href={PRIVACY_URL}>Privacy Policy</a>
           <a href={TRUST_URL}>Trust Center</a>
           <a href={`mailto:${CONTACT_EMAIL}`}>Contact</a>
@@ -56,6 +57,7 @@ function App() {
           <nav className="nav-links" aria-label="Primary">
             <a href="#how-it-works">How it works</a>
             <a href="/our-story">Our Story</a>
+            <a href="/news/">News &amp; Updates</a>
           </nav>
           <a className="sign-in desktop-sign-in" href={SIGN_IN_URL}>Sign in</a>
           <button
@@ -75,6 +77,7 @@ function App() {
           <nav className="mobile-menu-links" aria-label="Mobile">
             <a href="#how-it-works" onClick={() => setMenuOpen(false)}>How it works</a>
             <a href="/our-story" onClick={() => setMenuOpen(false)}>Our Story</a>
+            <a href="/news/" onClick={() => setMenuOpen(false)}>News &amp; Updates</a>
           </nav>
           <a className="mobile-enter" href={SIGN_IN_URL} onClick={() => setMenuOpen(false)}>Sign in</a>
           <p className="mobile-menu-signature">20 seconds. Clarity. Back to life.</p>
@@ -96,7 +99,7 @@ function App() {
                 Helping shape the first 100 households? <a href={FOUNDING_URL}>Join the Founding 100</a>
               </p>
               <p className="hero-secondary hero-beta-note">
-                The iPhone app is now in private TestFlight for Founding 100 families.{" "}<a href="#testflight-preview">Explore the beta preview</a>.
+                Apple approved the iPhone beta for external TestFlight testing.{" "}<a href="/news/testflight/">Read the announcement &amp; join the beta</a>.
               </p>
             </div>
           </div>

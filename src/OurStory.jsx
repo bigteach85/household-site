@@ -28,6 +28,7 @@ export default function OurStory() {
           <a className="brand" href="/" aria-label="household home"><HouseholdWordmark /></a>
           <nav className="nav-links" aria-label="Primary">
             <a href="/#how-it-works">How it works</a>
+            <a href="/caring-for-aging-parents/">Care for parents</a>
             <a href="/our-story">Our Story</a>
             <a href="/news/">News &amp; Updates</a>
           </nav>
@@ -48,6 +49,7 @@ export default function OurStory() {
           <div className="mobile-menu-brand"><HouseholdWordmark inverse /></div>
           <nav className="mobile-menu-links" aria-label="Mobile">
             <a href="/#how-it-works" onClick={() => setMenuOpen(false)}>How it works</a>
+            <a href="/caring-for-aging-parents/" onClick={() => setMenuOpen(false)}>Care for parents</a>
             <a href="/our-story" onClick={() => setMenuOpen(false)}>Our Story</a>
             <a href="/news/" onClick={() => setMenuOpen(false)}>News &amp; Updates</a>
           </nav>

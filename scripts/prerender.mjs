@@ -52,9 +52,9 @@ function applyPage(html, { title, description, canonical, body }) {
 }
 
 const homeHtml = applyPage(template, {
-  title: 'household — One calm place for family life',
+  title: 'Household | Family Organizer &amp; Care for Aging Parents',
   description:
-    'Your household is more than a calendar. Household is one calm place to see what your family needs, who handles it, and what’s next — including care for aging parents.',
+    'One calm place for family life. Household helps adult children and families coordinate care for aging parents, shared responsibilities, documents and plans.',
   canonical: 'https://householdstudio.com/',
   body: renderHome(),
 })
